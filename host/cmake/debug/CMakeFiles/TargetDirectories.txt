@@ -1,0 +1,3 @@
+/mnt/d/project/other/scptest/host/cmake/debug/CMakeFiles/rebuild_cache.dir
+/mnt/d/project/other/scptest/host/cmake/debug/CMakeFiles/edit_cache.dir
+/mnt/d/project/other/scptest/host/cmake/debug/CMakeFiles/APP.dir

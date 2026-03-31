@@ -1,0 +1,19 @@
+{
+    "files.associations": {
+        "tss_service.h": "c",
+        "psss_vtpm_control.h": "c",
+        "psss_fdau_control.h": "c",
+        "psss_idre_control.h": "c",
+        "psss_store_control.h": "c",
+        "psss_time_manage.h": "c",
+        "tcp_driver.h": "c",
+        "bsp_driver.h": "c",
+        "rawfskernel.h": "c",
+        "apexsemaphore.h": "c",
+        "ioss_iom_driver.h": "c",
+        "careri_ddbmfs.h": "c",
+        "stdlib.h": "c",
+        "stddef.h": "c"
+    },
+    "cmake.sourceDirectory": "/mnt/d/project/DX/tds_test/cmake"
+}

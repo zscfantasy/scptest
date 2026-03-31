@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "host", "host\host.vcxproj", "{23BEF0EB-A710-4806-8ECF-0243EA14B9AF}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "terminal", "terminal\terminal.vcxproj", "{270100A3-51CB-49B3-A8C0-19E321139117}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23BEF0EB-A710-4806-8ECF-0243EA14B9AF}.Debug|Win32.ActiveCfg = Debug|Win32
+		{23BEF0EB-A710-4806-8ECF-0243EA14B9AF}.Debug|Win32.Build.0 = Debug|Win32
+		{23BEF0EB-A710-4806-8ECF-0243EA14B9AF}.Release|Win32.ActiveCfg = Release|Win32
+		{23BEF0EB-A710-4806-8ECF-0243EA14B9AF}.Release|Win32.Build.0 = Release|Win32
+		{270100A3-51CB-49B3-A8C0-19E321139117}.Debug|Win32.ActiveCfg = Debug|Win32
+		{270100A3-51CB-49B3-A8C0-19E321139117}.Debug|Win32.Build.0 = Debug|Win32
+		{270100A3-51CB-49B3-A8C0-19E321139117}.Release|Win32.ActiveCfg = Release|Win32
+		{270100A3-51CB-49B3-A8C0-19E321139117}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

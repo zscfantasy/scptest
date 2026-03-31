@@ -1,0 +1,13 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "rebuild-app",
+            "type": "shell",
+            "command": "mkdir ${workspaceFolder}/cmake/debug; cd ${workspaceFolder}/cmake/debug; rm * -rf; cmake -DCMAKE_BUILD_TYPE=Debug ..; make -j",
+            "problemMatcher": [] // 声明无需扫描脚本输出
+        }
+    ]
+}
